@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-mock"
+version = "1.0.0"
+description = "Power Mock — Dynamic API Mock Server with CLI and Interactive Arabic Web Dashboard by Power Development"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    { name = "Power Development" }
+]
+maintainers = [
+    { name = "Power Development" }
+]
+keywords = ["api", "mock", "mock-server", "fastapi", "uvicorn", "cli", "power-development"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Environment :: Web Environment",
+    "Framework :: FastAPI",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "fastapi>=0.110.0,<1.0.0",
+    "uvicorn[standard]>=0.27.0,<1.0.0",
+    "pydantic>=2.5.0,<3.0.0",
+    "httpx>=0.27.0,<1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "build>=1.0.0",
+    "twine>=5.0.0",
+]
+
+[project.scripts]
+power-mock = "power_mock.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/power-development/power-mock"
+Repository = "https://github.com/power-development/power-mock"
+Issues = "https://github.com/power-development/power-mock/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["power_mock*"]
+
+[tool.setuptools.package-data]
+power_mock = ["web/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
