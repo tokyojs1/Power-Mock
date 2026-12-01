@@ -50,9 +50,9 @@ dev = [
 power-mock = "power_mock.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/power-development/power-mock"
-Repository = "https://github.com/power-development/power-mock"
-Issues = "https://github.com/power-development/power-mock/issues"
+Homepage = "https://github.com/tokyojs1/power-mock"
+Repository = "https://github.com/tokyojs1/power-mock"
+Issues = "https://github.com/tokyojs1/power-mock/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
